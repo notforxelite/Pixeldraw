@@ -1,1 +1,25 @@
 <!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Pixeldraw</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<main class="app">
+			<h1>Pixeldraw</h1>
+			<div id="canvas"></div>
+			<div class="previews">
+				<div class="preview active" id="preview1"></div>
+				<div class="preview" id="preview2"></div>
+				<div class="preview" id="preview3"></div>
+			</div>
+			<input type="range" id="hue" min="0" max="360" value="0">
+			<input type="range" id="sat" min="0" max="100" value="100">
+			<input type="range" id="light" min="0" max="100" value="50">
+			<button id="save">Save PNG</button>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>
